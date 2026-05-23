@@ -1,0 +1,3 @@
+Scor = (RaportActivitate * 65) + ((1 - PenalizareFluctuație) * 25) + BonusFlow - PenalizareInactivitate
+XP_{necesar} = 100 * (1.5^{Nivel - 1})
+
